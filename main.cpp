@@ -9,8 +9,6 @@ extern "C" void eager_signal();
 int main() {
     reverse_only_letters();
     excel_column_title_conversion();
-    check_divisibility_rule_eleven();
-    decode_differential_bits();
     mellow_thicket();
     subtle_harbor();
     cobalt_thicket();
